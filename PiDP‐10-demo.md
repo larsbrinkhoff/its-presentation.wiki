@@ -5,9 +5,15 @@ but importantly, also a lasting impact in terms of Open Source culture) and the 
 
 1. early history of computing
 
+Batch computing.  IBM dominant.  Timesharing experiments.  CTSS
+
 ---
 
 2. the PDP-10 in that context
+
+DEC new startup.  Makes smaller inexpensive computers.  PDP-1
+
+PDP-6 as entry for Project MAC.  Almost broke the company.  PDP-10
 
 ---
 
