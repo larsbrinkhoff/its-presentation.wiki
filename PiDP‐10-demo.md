@@ -13,7 +13,7 @@ Batch computing.  IBM dominant.  Timesharing experiments.  CTSS
 
 DEC new startup.  Makes smaller inexpensive computers.  PDP-1
 
-PDP-6 as entry for Project MAC.  Almost broke the company.  PDP-10
+PDP-6 large timesharing computer, entry for Project MAC.  Almost broke the company.  PDP-10
 
 ---
 
