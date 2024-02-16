@@ -2,13 +2,17 @@
 
 Schedule:
 
-- Visit Sussman's office on Friday.  Rest up from jet lag.
-- Lars wants to spend some time with my family on Saturday
-- MIT Museum is on Monday.
-- Boston Dynamics.
-- RICM.
-- Maybe SIBP.  Still working on that.
-- Lars will try to meet with Michael Speciner to photograph his listings.
+| Day | Morning | Afternoon | Evening
+| --- | --- | --- | ---
+| Thursday | | | Arrival
+| Friday | | Sussman's office |
+| Saturday | | Lars with family | Dinner at hotel
+| Monday | | MIT Museum |
+| ? | Boston Dynamics.
+| ? | RICM.
+| ? | Maybe SIBP.
+| ? | Speciner |
+| Thursday | Departure
 
 ---
 
