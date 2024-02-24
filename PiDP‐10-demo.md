@@ -4,14 +4,15 @@ Schedule:
 
 | Day | Morning | Afternoon | Evening
 | --- | --- | --- | ---
-| Thursday | | | Arrival
-| Friday | | Sussman's office |
-| Saturday | | Lars with family | Dinner at hotel
-| Sunday | | RICM? | Prepare MITM?
-| Monday | Nervous pacing | MIT Museum |
-| Tuesday | | Boston Dynamics?
+| Thursday, March 28 | | | Arrival
+| Friday, March 29 | | Sussman's office |
+| Saturday, March 30 | | Lars with family | Dinner at hotel
+| Sunday, March 31 | | RICM? | Prepare MITM?
+| Monday, April 1 | Nervous pacing | MIT Museum |
+| Tuesday, April 2 | | Boston Dynamics?
+| Wednesday, April 3 |
 | ? | Speciner |
-| Thursday | Departure
+| Thursday, April 4 | Departure
 
 ---
 
