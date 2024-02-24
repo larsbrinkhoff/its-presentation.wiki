@@ -9,7 +9,7 @@ Schedule:
 | Saturday | | Lars with family | Dinner at hotel
 | Sunday | | RICM? | Prepare MITM?
 | Monday | Nervous pacing | MIT Museum |
-| Tuesday | Boston Dynamics?
+| Tuesday | | Boston Dynamics?
 | ? | Speciner |
 | Thursday | Departure
 
