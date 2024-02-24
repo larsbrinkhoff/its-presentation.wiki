@@ -10,7 +10,6 @@ Schedule:
 | Monday | Nervous pacing | MIT Museum |
 | ? | Boston Dynamics.
 | ? | RICM.
-| ? | Maybe SIBP.
 | ? | Speciner |
 | Thursday | Departure
 
