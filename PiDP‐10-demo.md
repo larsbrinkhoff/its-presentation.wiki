@@ -7,6 +7,7 @@ Schedule:
 | Thursday | | | Arrival
 | Friday | | Sussman's office |
 | Saturday | | Lars with family | Dinner at hotel
+| Sunday | | Set up things? |
 | Monday | Nervous pacing | MIT Museum |
 | ? | Boston Dynamics.
 | ? | RICM.
