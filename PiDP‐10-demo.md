@@ -16,18 +16,17 @@ Schedule:
 
 ---
 
-0. Intro - the MIT AI Lab has a unique place in history for the culture it created (earliest hackers), the impact that had (major innovations at the time,
-but importantly, also a lasting impact in terms of Open Source culture) and the reason this happened (MIT/DARPA/DEC)
+0. **OSCAR** Intro
+
+The MIT AI Lab has a unique place in history for the culture it created (earliest hackers), the impact that had (major innovations at the time, but importantly, also a lasting impact in terms of Open Source culture) and the reason this happened (MIT/DARPA/DEC).
 
 ---
 
-1. early history of computing
-
-Batch computing.  IBM dominant.  Timesharing experiments.  CTSS
+1. **LARS** Early history of computing.  Batch computing.  IBM dominant.  Timesharing experiments.  CTSS
 
 ---
 
-2. the PDP-10 in that context
+2. **LARS** The PDP-10 in that context.
 
 DEC new startup.  Makes smaller inexpensive computers.  PDP-1
 
@@ -35,15 +34,15 @@ PDP-6 large timesharing computer, entry for Project MAC.  Almost broke the compa
 
 ---
 
-3. 'what happened at the MIT AI Lab'
+3. **OSCAR** What happened at the MIT AI Lab.
 
 Referring to Levy's 'Hackers' book, this project takes another angle. Not preserving the human-interest stories, or the dry factuals, but to preserve what was actually there. By reconstructing a fully functional version of the Lab.
 
-4. What was the AI Lab, what was in there and why? Brief overview of hardware with micro anecdotes
+4. **LARS** What was the AI Lab, what was in there and why?  Brief overview of hardware with micro anecdotes.
 
 ---
 
-Then, the demo. And then, I would think the purpose of the presentation/demonstration is to show highlights that 'speak' to regular people. So I am tempted to keep things visual, mixing live use of ITS with slides to set the context
+Then, the demo. And then, I would think the purpose of the presentation/demonstration is to show highlights that 'speak' to regular people. So I am tempted to keep things visual, mixing live use of ITS with slides to set the context.
 
 5. ITS itself. Boot up, do some basic stuff, end with PEEK on the type 340. Because, visual.
 
@@ -65,4 +64,4 @@ I am stuck thinking that Early AI is a definite story line in the current day an
 The above sequence could be a really impressive thing that sticks in people's minds, IMHO
 
 13. Early networking and the advent on the internet. Talk about the IMP
-14. Run Mazewar to get a visual impact: on this machine, to show that hey, someone from the UK could play an online game with an MIT student - networking
+14. Run Mazewar to get a visual impact: on this machine, to show that hey, someone from the UK could play an online game with an MIT student - networking.
