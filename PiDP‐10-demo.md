@@ -16,6 +16,11 @@ Schedule:
 
 ---
 
+-1. Presentation.  Who are we?  Why are we doing this?
+
+---
+
+
 0. **OSCAR** Intro
 
 The MIT AI Lab has a unique place in history for the culture it created (earliest hackers), the impact that had (major innovations at the time, but importantly, also a lasting impact in terms of Open Source culture) and the reason this happened (MIT/DARPA/DEC).
