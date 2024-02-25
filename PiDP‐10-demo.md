@@ -8,8 +8,8 @@ Schedule:
 | Friday, March 29 | | Sussman's office |
 | Saturday, March 30 | | Lars with family | Dinner at hotel
 | Sunday, March 31 | | Prepare MITM?
-| Monday, April 1 | Nervous pacing | MIT Museum |
-| Tuesday, April 2 | | | RICM?
+| Monday, April 1 | Nervous pacing | MIT Museum 2:30 |
+| Tuesday, April 2 | | | RICM 5:00
 | Wednesday, April 3 | | Boston Dynamics? |
 | ? | Speciner |
 | Thursday, April 4 | Departure
