@@ -10,7 +10,7 @@ Schedule:
 | Sunday, March 31 | | Prepare MITM?
 | Monday, April 1 | Nervous pacing | MIT Museum 2:30 |
 | Tuesday, April 2 | | | RICM 5:00
-| Wednesday, April 3 | | Boston Dynamics? |
+| Wednesday, April 3 | | Boston Dynamics |
 | ? | Speciner |
 | Thursday, April 4 | Departure
 
