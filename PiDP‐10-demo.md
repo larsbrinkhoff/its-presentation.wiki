@@ -11,9 +11,9 @@ Schedule:
 | Monday, April 1 | Nervous pacing | MIT Museum 2:30 |
 | Tuesday, April 2 | | | RICM 5:00
 | Wednesday, April 3 | | Boston Dynamics 1:00 |
-| ? | Speciner |
 | Thursday, April 4 | Departure
 
+Speciner & CamExec.  
 Boston Dynamics: 200 Smith St, Waltham, MA 02451
 
 ---
