@@ -67,6 +67,7 @@ I am stuck thinking that Early AI is a definite story line in the current day an
 10. Game of Life, the Conway and Gosper story in a nutshell while it runs
 11. LISP, Eliza
 12. Shrdlu
+12½.  Color scope: FORMS
 
 The above sequence could be a really impressive thing that sticks in people's minds, IMHO
 
