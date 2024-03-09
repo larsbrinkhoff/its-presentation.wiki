@@ -7,13 +7,12 @@ Schedule:
 | Thursday, March 28 | | | Arrival
 | Friday, March 29 | | Sussman's office |
 | Saturday, March 30 | | Lars with family | Dinner at hotel
-| Sunday, March 31 | | Prepare MITM?
+| Sunday, March 31 | Speciner | Prepare MITM?
 | Monday, April 1 | Nervous pacing | MIT Museum 2:30 |
 | Tuesday, April 2 | | | RICM 5:00
 | Wednesday, April 3 | | Boston Dynamics 1:00 |
 | Thursday, April 4 | Departure
 
-Speciner & CamExec.  
 Boston Dynamics: 200 Smith St, Waltham, MA 02451
 
 ---
