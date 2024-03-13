@@ -14,7 +14,6 @@ Schedule:
 | Thursday, April 4 | Departure
 
 Boston Dynamics: 200 Smith St, Waltham, MA 02451  
-esday April 2 5-8pm
 RICM Learning Lab: 1755 Bald Hill Rd, Warwick, RI 02886
 
 ---
