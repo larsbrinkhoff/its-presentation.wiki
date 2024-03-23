@@ -46,4 +46,27 @@ Hardware part: Emulating AI lab hardware.  PDP-10 replica.
 - Imlac
 - Networking: IMP/Arpanet, Chaosnet
 
-### Demo proper.
+### Demo proper
+
+I would think the purpose of the presentation/demonstration is to show highlights that 'speak' to regular people. So I am tempted to keep things visual, mixing live use of ITS with slides to set the context.
+
+1. ITS itself. Boot up, do some basic stuff, end with PEEK on the type 340. Because, visual.
+
+So what innovations did this monster system in the hands of hackers spawn? Each of this is slide - demo - concluding slide?
+
+2. Chess (340 again)
+3. Spacewar. Just because it links back to early history, people stories, and is visual.
+4. short run through INFO, highlighting how this system is accessible to normal people, and how newbie students could find their way
+5. ...that leads into the Knight TV terminals, nice story, visual. 
+
+I am stuck thinking that Early AI is a definite story line in the current day and age, so:
+
+6. Game of Life, the Conway and Gosper story in a nutshell while it runs
+7. LISP, Eliza
+8. Shrdlu
+9.  Color scope: FORMS
+
+The above sequence could be a really impressive thing that sticks in people's minds, IMHO
+
+10. Early networking and the advent on the internet. Talk about the IMP
+11. Run Mazewar to get a visual impact: on this machine, to show that hey, someone from the UK could play an online game with an MIT student - networking.
