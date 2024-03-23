@@ -6,23 +6,33 @@ Lars Brinkhoff and Oscar Vermeulen
 
 ### Short presentation
 
-I'm Lars Brinkhoff.  I'm Oscar Vermeulen.
+"I'm Lars Brinkhoff."  "I'm Oscar Vermeulen."
 
-Very short, what is this about.
-
-### Introduction, what is the AI lab.
-
-### Short computer history leading up to DEC and the PDP-10.
+We are here to talk about MIT's Incompatible Timesharing System, and how we recreated the system and made a computer replica to run it.
 
 ### Why are we doing this?
 
-Me: hooked as a kid, etc.  You: PiDP-8, 11, then 10.
+Lars: hooked by reading Hacker's Dictionary as a kid.
+
+Oscar: PiDP-8, 11.  Then inspired by ITS.
+
+### Introduction, what is the AI lab.
+
+The MIT AI Lab has a unique place in history for the culture it created (earliest hackers), the impact that had (major innovations at the time, but importantly, also a lasting impact in terms of Open Source culture) and the reason this happened (MIT/DARPA/DEC).
+
+Referring to Levy's 'Hackers' book, this project takes another angle. Not preserving the human-interest stories, or the dry factuals, but to preserve what was actually there. By reconstructing a fully functional version of the Lab.
+
+### Short computer history leading up to DEC and the PDP-10.
+
+Early history of computing. Batch computing. IBM dominant. Whirlwind. Timesharing experiments. CTSS, Project MAC, Multics.
+
+DEC new startup. Makes smaller inexpensive computers. PDP-1. PDP-6 large timesharing computer, entry for Project MAC. Almost broke the company. PDP-10.
 
 ### Recovery project.
 
-Software part: Rebuilding ITS from scratch, file by file.  MIT tape archives.
+Software part: Many people building up over the years.  Rebuilding ITS from scratch, file by file.  MIT tape archives.
 
-Hardware part: PDP-10 replica.
+Hardware part: Emulating AI lab hardware.  PDP-10 replica.
 
 ### Overview of fun AI lab hardware.
 
