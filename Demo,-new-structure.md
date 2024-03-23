@@ -43,6 +43,8 @@ Hardware part: Emulating AI lab hardware.  PDP-10 replica.
 - 340 display
 - TV-11
 - XGP-11
+- Logo, SITS, 2500
+- Lisp Machine
 - Imlac
 - Networking: IMP/Arpanet, Chaosnet
 
