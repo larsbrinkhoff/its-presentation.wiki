@@ -36,4 +36,12 @@ Hardware part: Emulating AI lab hardware.  PDP-10 replica.
 
 ### Overview of fun AI lab hardware.
 
+- The PDP-10 is central to the lab.
+- PDP-6 on the side.
+- 340 display
+- TV-11
+- XGP-11
+- Imlac
+- Networking: IMP/Arpanet, Chaosnet
+
 ### Demo proper.
