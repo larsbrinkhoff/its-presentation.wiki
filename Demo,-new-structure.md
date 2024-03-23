@@ -13,27 +13,29 @@ We are here to talk about MIT's Incompatible Timesharing System, and how we recr
 
 ### Why are we doing this?
 
-Lars: hooked by reading Hacker's Dictionary as a kid.
+Lars: Hooked by reading the PDP-10 and hacker culture in *Hacker's Dictionary* as a kid.
 
 Oscar: PiDP-8, 11.  Then inspired by ITS.
 
-Both: we want people to experience the ultimate hacker playground.
+Both: We want people to experience the ultimate hacker playground, encapsulated in a gadget with blinking lights and switches.
 
 ### What is the AI lab?
 
 The MIT AI Lab has a unique place in history for the culture it created (earliest hackers), the impact that had (major innovations at the time, but importantly, also a lasting impact in terms of Open Source culture) and the reason this happened (MIT/DARPA/DEC).
 
-Referring to Levy's 'Hackers' book, this project takes another angle. Not preserving the human-interest stories, or the dry factuals, but to preserve what was actually there. By reconstructing a fully functional version of the Lab.
+Referring to Levy's 'Hackers' book, this project takes another angle. Not preserving the human-interest stories, or the dry factuals, but to preserve what was actually there.  By reconstructing a fully functional version of the Lab.
 
 ### What is the PDP-10?
 
-Early history of computing. Batch computing. IBM dominant. Whirlwind. Timesharing experiments. CTSS, Project MAC, Multics.
+Early history of computing.  Batch computing.  IBM dominant.
 
-DEC new startup. Makes smaller inexpensive computers. PDP-1. PDP-6 large timesharing computer, entry for Project MAC. Almost broke the company. PDP-10.
+Whirlwind.  Timesharing experiments.  CTSS, Project MAC, Multics.
+
+DEC new startup.  Makes smaller inexpensive computers.  PDP-1, small and inexpensive.  PDP-6, large timesharing computer, entry for Project MAC.  Almost broke the company.  PDP-10.
 
 ### Recovery project.
 
-Software part: Many people building up over the years.  Rebuilding ITS from scratch, file by file.  MIT tape archives.
+Software part: Many, many (many!) people building up over the years.  Rebuilding ITS from scratch, file by file.  MIT tape archives.  KA10 emulator unlocked AI lab world.
 
 Hardware part: Emulating AI lab hardware.  PDP-10 replica.
 
@@ -61,17 +63,18 @@ So what innovations did this monster system in the hands of hackers spawn? Each 
 
 2. Chess (340 again)
 3. Spacewar. Just because it links back to early history, people stories, and is visual.
-4. short run through INFO, highlighting how this system is accessible to normal people, and how newbie students could find their way
-5. ...that leads into the Knight TV terminals, nice story, visual. 
+4. Munching squares and Minskytron using switches.
+5. Short run through INFO, highlighting how this system is accessible to normal people, and how newbie students could find their way
+6. ...that leads into the Knight TV terminals, nice story, visual. 
 
 I am stuck thinking that Early AI is a definite story line in the current day and age, so:
 
-6. Game of Life, the Conway and Gosper story in a nutshell while it runs
-7. LISP, Eliza
-8. Shrdlu
-9.  Color scope: FORMS
+7. Game of Life, the Conway and Gosper story in a nutshell while it runs
+8. LISP, Eliza
+9. SHRDLU
+10. Color scope: FORMS
 
 The above sequence could be a really impressive thing that sticks in people's minds, IMHO
 
-10. Early networking and the advent on the internet. Talk about the IMP
-11. Run Mazewar to get a visual impact: on this machine, to show that hey, someone from the UK could play an online game with an MIT student - networking.
+11. Early networking and the advent on the internet. Talk about the IMP
+12. Run Mazewar to get a visual impact: on this machine, to show that hey, someone from the UK could play an online game with an MIT student - networking.
