@@ -46,7 +46,9 @@ Hardware part: Emulating AI lab hardware.  PDP-10 replica.
 - Logo, SITS, 2500
 - Lisp Machine
 - Imlac
-- Networking: IMP/Arpanet, Chaosnet
+- Chaosnet
+- IMP
+- Arpanet (need to recreate dozens of hosts)
 
 ### Demo proper
 
