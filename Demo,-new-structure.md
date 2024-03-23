@@ -1,6 +1,7 @@
 ### SPECIAL SEMINAR
 
-Reconstructing the History of Incompatible Computing
+Reconstructing the History of Incompatible Computing  
+<sub><sup>*The AI KA10 has been unflushed, please update your programs*</sup></sub>
 
 Lars Brinkhoff and Oscar Vermeulen
 
