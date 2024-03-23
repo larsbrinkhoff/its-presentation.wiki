@@ -4,7 +4,7 @@ Reconstructing the History of Incompatible Computing
 
 Lars Brinkhoff and Oscar Vermeulen
 
-### Short presentation
+### Short overview
 
 "I'm Lars Brinkhoff."  "I'm Oscar Vermeulen."
 
