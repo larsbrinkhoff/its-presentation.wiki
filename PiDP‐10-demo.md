@@ -5,7 +5,7 @@ Schedule:
 | Day | Morning | Afternoon | Evening
 | --- | --- | --- | ---
 | Thursday, March 28 | | | Arrival
-| Friday, March 29 | | Lunch with Guy, **Sussman's office 1:30** |
+| Friday, March 29 | | Lunch with Guy 11:30, **Sussman's office 1:30** |
 | Saturday, March 30 | | Lars with family | Dinner at hotel
 | Sunday, March 31 | **Speciner** | Prepare MITM?
 | Monday, April 1 | Nervous pacing | **MIT Museum 2:30** |
@@ -13,6 +13,8 @@ Schedule:
 | Wednesday, April 3 | | **Boston Dynamics 1:00** |
 | Thursday, April 4 | Departure
 
+Friday lunch: MIT Museum front desk
+Meet with Speciner: MIT Builing 62
 Boston Dynamics: 200 Smith St, Waltham, MA 02451  
 RICM Learning Lab: 1755 Bald Hill Rd, Warwick, RI 02886
 
