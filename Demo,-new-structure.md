@@ -13,7 +13,7 @@ We are here to talk about MIT's Incompatible Timesharing System, and how we recr
 
 ### Why are we doing this?
 
-Lars: Hooked by reading the PDP-10 and hacker culture in *Hacker's Dictionary* as a kid.
+Lars: Hooked by reading about the PDP-10 and hacker culture in *Hacker's Dictionary* as a kid.
 
 Oscar: PiDP-8, 11.  Then inspired by ITS.
 
