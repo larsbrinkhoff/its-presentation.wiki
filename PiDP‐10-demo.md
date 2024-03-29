@@ -6,7 +6,7 @@ Schedule:
 | --- | --- | --- | ---
 | Thursday, March 28 | | | Arrival
 | Friday, March 29 | | Lunch with Guy 11:30, **Sussman's office 1:30** |
-| Saturday, March 30 | | Lars with family | Dinner at hotel
+| Saturday, March 30 | | Lars with family | Dinner
 | Sunday, March 31 | **Speciner 9:00** | Prepare MITM?
 | Monday, April 1 | Nervous pacing | **MIT Museum 2:30** |
 | Tuesday, April 2 | | Drive to Providence | **RICM 5:00**
